@@ -96,3 +96,5 @@ bun run dev
 ## Other project
 
 From the creator: [SmartHeadshots AI — AI headshot generator](https://www.smartheadshots.ai/).
+
+Also from the creator: [AI Room Design App — AI room design](https://www.airoomdesignapp.com).
